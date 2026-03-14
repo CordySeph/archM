@@ -1,0 +1,382 @@
+# ArchM Enhanced Package List
+# Updated with proper repositories and mobile-specific packages
+
+## Base System (from core/extra)
+base
+linux-firmware
+archlinux-keyring
+pacman
+systemd
+dbus
+udev
+
+## Cross-architecture support
+qemu-user-static
+binfmt-support
+
+## Mobile Kernel Support
+linux
+linux-headers
+# Custom kernel modules will be built from source
+
+## Display System - Mobile Optimized
+wayland
+weston
+phosh
+gnome-shell-mobile
+mutter-mobile
+gtk4
+libhandy
+libadwaita
+
+# Alternative display managers
+gdm
+lightdm
+sddm
+
+## Graphics Drivers - Mobile GPUs
+mesa
+vulkan-driver
+# Qualcomm Adreno
+mesa-vulkan-freedreno
+# ARM Mali
+mesa-vulkan-panfrost
+# Additional drivers
+xf86-video-fbdev
+xf86-video-modesetting
+
+## Telephony Stack - Mobile Communication
+modemmanager
+ofono
+pulseaudio
+pulseaudio-bluetooth
+rtcom
+libqmi
+libmbim
+mm-common
+
+## Network Management - Mobile Broadband
+networkmanager
+mobile-broadband-provider-info
+wpa_supplicant
+bluez
+bluez-utils
+# Additional network tools
+iw
+wireless_tools
+rfkill
+
+## Audio System - Mobile Audio
+pipewire
+pipewire-pulse
+wireplumber
+# Audio codecs
+alsa-firmware
+sox
+alsa-utils
+
+## Input System - Touch and Gesture
+libinput
+xf86-input-libinput
+touchegg
+geis
+# Touchscreen calibration
+xinput_calibrator
+
+## Power Management - Mobile Optimization
+upower
+tlp
+thermald
+powertop
+cpupower
+
+## Security - Mobile Security
+apparmor
+polkit
+gnome-keyring
+fprintd
+# Additional security
+fail2ban
+rkhunter
+chkrootkit
+
+## File Systems - Mobile Storage
+e2fsprogs
+dosfstools
+exfat-utils
+ntfs-3g
+btrfs-progs
+f2fs-tools
+# Mobile filesystems
+mtp-tools
+android-udev-rules
+
+## Mobile Tools - Device Integration
+geoclue
+gpsd
+iio-sensor-proxy
+# Device management
+usbmuxd
+ideviceinstaller
+
+## Development Tools - For On-device Development
+git
+gcc
+make
+pkg-config
+meson
+ninja
+cmake
+python
+python-pip
+
+## Core Mobile Applications - Pre-installed
+# Communication
+calls
+chats
+gnome-contacts
+# Web
+epiphany
+firefox
+# Media
+gnome-photos
+gnome-music
+gnome-videos
+rhythmbox
+# Productivity
+gnome-calendar
+gnome-clocks
+gnome-calculator
+gnome-maps
+gnome-weather
+gnome-notes
+# System
+gnome-settings
+gnome-system-monitor
+gnome-terminal
+nautilus
+
+## Mobile-specific Packages - From DanctNIX Repository
+# These may not be in standard repositories
+# phoc
+# squeekboard
+# phosh-mobile-settings
+# feedbackd
+# phosh-antispam
+# phosh-tour
+
+## Additional Mobile Applications
+# Social
+telegram-desktop
+signal-desktop
+discord
+# Office
+libreoffice-fresh
+# Media
+vlc
+mpv
+# Development
+code
+vim
+emacs
+
+## Fonts - Mobile Optimized
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+ttf-liberation
+# Mobile-friendly fonts
+ttf-dejavu
+ttf-droid
+
+## Themes - Mobile UI
+gnome-themes-extra
+adwaita-icon-theme
+papirus-icon-theme
+# Mobile themes
+gnome-backgrounds
+
+## System Libraries - Dependencies
+glib2
+glibc
+gcc-libs
+zlib
+openssl
+readline
+ncurses
+pcre
+sqlite
+
+## Hardware Support Libraries
+libusb
+libpciaccess
+libdrm
+mesa-libgl
+vulkan-icd-loader
+
+## Bluetooth Support
+bluez
+bluez-libs
+bluez-utils
+obex-data-server
+
+## Camera Support
+v4l-utils
+libcamera
+gst-plugins-base
+gst-plugins-good
+gst-plugins-bad
+gst-plugins-ugly
+
+## Sensor Support
+iio-sensor-proxy
+lm_sensors
+hddtemp
+
+## Location Services
+geoclue
+gpsd
+gpsd-clients
+
+## Package Management - Enhanced
+pacman-contrib
+reflector
+pacutils
+# AUR helpers (if available)
+yay
+paru
+
+## Documentation
+man-db
+man-pages
+info
+tldr
+
+## System Monitoring
+htop
+iotop
+nethogs
+iftop
+lsof
+strace
+ltrace
+
+## Archive Tools
+tar
+gzip
+bzip2
+xz
+zip
+unzip
+p7zip
+
+## Text Processing
+sed
+awk
+grep
+findutils
+coreutils
+diffutils
+
+## Network Tools
+curl
+wget
+rsync
+openssh
+net-tools
+iproute2
+
+## Shell and Terminal
+bash
+zsh
+fish
+tmux
+screen
+
+## Additional Utilities
+tree
+htop
+neofetch
+screenfetch
+lscpu
+lspci
+lsusb
+
+## Debugging Tools
+gdb
+strace
+valgrind
+perf
+
+## Backup Tools
+rsync
+borgbackup
+timeshift
+
+## Encryption
+cryptsetup
+ecryptfs-utils
+veracrypt
+
+## Virtualization Support
+qemu
+libvirt
+virt-manager
+docker
+podman
+
+## Container Support
+buildah
+skopeo
+podman-compose
+
+## Development Libraries
+gtk3
+gtk4
+qt5-base
+qt6-base
+wxgtk3
+python-numpy
+python-scipy
+
+## Audio/Video Libraries
+gstreamer
+ffmpeg
+libavcodec
+libavformat
+libavutil
+
+## Image Libraries
+libpng
+libjpeg-turbo
+libtiff
+libwebp
+
+## Font Libraries
+freetype2
+fontconfig
+harfbuzz
+
+## Database Libraries
+sqlite
+postgresql-libs
+mariadb-libs
+
+## Network Libraries
+libcurl
+libmicrohttpd
+libsoup
+webkit2gtk
+
+## System Libraries
+systemd-libs
+elogind
+polkit
+
+## Additional Mobile Packages
+# These may need to be built from source or AUR
+# mobile-broadband-provider-info
+# network-manager-applet
+# nm-connection-editor
+# gnome-shell-extension-mobile
+# gnome-shell-extension-arc-menu

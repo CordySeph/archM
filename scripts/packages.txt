@@ -1,0 +1,112 @@
+# ArchM Core Packages
+
+## Base System
+base
+linux-firmware
+archlinux-keyring
+pacman
+systemd
+dbus
+udev
+
+## Mobile Kernel
+linux
+linux-headers
+# Custom kernel config will be applied
+
+## Display System
+wayland
+weston
+phosh
+gnome-shell-mobile
+mutter-mobile
+gtk4
+libhandy
+libadwaita
+
+## Graphics Drivers
+mesa
+vulkan-driver
+# Qualcomm Adreno
+mesa-vulkan-freedreno
+# ARM Mali
+mesa-vulkan-panfrost
+
+## Telephony
+modemmanager
+ofono
+pulseaudio
+pulseaudio-bluetooth
+rtcom
+
+## Network Management
+networkmanager
+mobile-broadband-provider-info
+wpa_supplicant
+bluez
+bluez-utils
+
+## Audio
+pipewire
+pipewire-pulse
+wireplumber
+
+## Input
+libinput
+xf86-input-libinput
+touchegg
+
+## Power Management
+upower
+tlp
+thermald
+
+## Security
+apparmor
+polkit
+gnome-keyring
+
+## File Systems
+e2fsprogs
+dosfstools
+exfat-utils
+ntfs-3g
+btrfs-progs
+
+## Mobile Tools
+geoclue
+gpsd
+iio-sensor-proxy
+
+## Development Tools
+git
+gcc
+make
+pkg-config
+meson
+ninja
+# Kernel build dependencies (CRITICAL)
+bc
+bison
+flex
+cpio
+kmod
+openssl
+pahole
+rsync
+# ARM Support
+qemu-user-static
+qemu-user-static-binfmt
+binutils
+
+## UI Applications
+calls
+chats
+epiphany
+gnome-contacts
+gnome-clocks
+gnome-maps
+gnome-weather
+gnome-calculator
+gnome-calendar
+gnome-photos
